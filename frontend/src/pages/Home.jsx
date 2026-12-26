@@ -27,13 +27,71 @@ const Home = () => {
     { q: "What is your return policy?", a: "We have a 7-day no-questions-asked return policy for unopened products." }
   ];
 
+  const homeSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map((faq) => ({
+      "@type": "Question",
+      "name": faq.q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": faq.a
+      }
+    }))
+  };
+
+  const seoTopics = [
+    {
+      title: "Wild Boar & Wildlife Crop Defense",
+      desc: "Protect maize, paddy, sugarcane, and groundnut farms with long-lasting organic wild boar repellent granules.",
+      productLink: "/product/organic-wild-boar-repellent",
+      productLabel: "Shop Wild Boar Repellent",
+      guideLink: "/blog/how-to-protect-crops-from-wild-boars",
+      guideLabel: "Read Wild Boar Control Guide"
+    },
+    {
+      title: "Organic Snake Repellent for Farms & Homes",
+      desc: "Create a natural herbal perimeter barrier to keep snakes away from agricultural fields, poultry sheds, and homes.",
+      productLink: "/product/organic-snake-repellent",
+      productLabel: "Shop Snake Repellent Powder",
+      guideLink: "/blog/best-snake-repellent-for-farms-in-india",
+      guideLabel: "Read Snake Prevention Guide"
+    },
+    {
+      title: "Monkey, Peacock & Bird Deterrence",
+      desc: "Safeguard orchards, arecanut, coconut, and coffee plantations without harming wildlife using taste & aroma repellents.",
+      productLink: "/product/organic-monkey-repellent-nuts",
+      productLabel: "Shop Monkey Repellent Nuts",
+      guideLink: "/blog/monkey-repellent-for-farms-how-to-protect-crops-without-harming-wildlife",
+      guideLabel: "Read Monkey Repellent Guide"
+    },
+    {
+      title: "Rat, Squirrel & Car Wiring Protection",
+      desc: "Stop rodents from damaging farm crops, grain storage, tractors, and car engine wiring with non-toxic organic sprays.",
+      productLink: "/product/organic-rat-repellent-spray",
+      productLabel: "Shop Car Rat Repellent Spray",
+      guideLink: "/blog/best-rat-repellent-spray-for-cars",
+      guideLabel: "Read Rodent Protection Guide"
+    }
+  ];
+
   return (
     <div className="flex flex-col min-h-screen w-full overflow-x-hidden">
       <SEO
-        title="Agrishield India | Best Organic Crop Protection & Pest Control Products"
-        description="Shop India's trusted organic crop protection products, wild animal deterrents, solar alarm strobes, and pest control repellents at Agrishield."
-        keywords={['Agrishield', 'crop protection India', 'wild boar repellent', 'solar alarm light', 'organic snake repellent', 'farm fence', 'pest control products for agriculture']}
+        title="Agrishield India | Organic Crop Protection & Wild Animal Repellents"
+        description="Shop 100% organic crop protection & wild animal repellents in India: wild boar repellent, snake repellent powder, monkey repellent nuts, car rat spray & BONDON-B."
+        keywords={[
+          'Agrishield India',
+          'organic crop protection India',
+          'wild boar repellent granules',
+          'organic snake repellent powder',
+          'monkey repellent for farms',
+          'rat repellent spray for cars',
+          'BONDON-B animal and bird repellent',
+          'eco-friendly pest control for agriculture'
+        ]}
         canonical="https://agrishield.in"
+        schema={homeSchema}
       />
       {/* Responsive Hero Banner Section (Single Swiper with <picture> element for 0 wasted bytes & perfect AI accessibility tree) */}
       <section aria-label="Featured Crop Protection Banners" className="relative w-full">
@@ -126,10 +184,10 @@ const Home = () => {
                 THE AGRISHIELD PROMISE
               </div>
 
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4 md:mb-6 leading-tight">
-                Protecting Crops. <br />
-                <span className="text-primary">Empowering Farmers.</span>
-              </h2>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4 md:mb-6 leading-tight">
+                Organic Crop Protection. <br />
+                <span className="text-primary">Empowering Indian Farmers.</span>
+              </h1>
 
               <p className="text-gray-600 text-base sm:text-lg mb-6 md:mb-8 leading-relaxed">
                 We bridge traditional agriculture with modern, non-toxic bio-repellents and premium solutions. Our mission is simple: keep your harvest 100% safe from wild animals, pests, and environmental stress.
@@ -279,6 +337,44 @@ const Home = () => {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Crop Protection Topics & Farming Guides (SEO Content & Internal Backlinks) */}
+      <section className="py-12 md:py-16 bg-gray-50 w-full border-t border-gray-100">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
+          <div className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
+            <span className="text-primary font-bold tracking-wider uppercase text-xs sm:text-sm">Crop Protection Advisory</span>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mt-2 mb-3">
+              Organic Pest &amp; Wildlife Control Solutions by Topic
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base">
+              Explore targeted organic repellents and step-by-step farming guides to protect your crops, orchards, warehouses, and vehicles naturally.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {seoTopics.map((topic, idx) => (
+              <div key={idx} className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                <div>
+                  <h3 className="text-lg font-extrabold text-gray-900 mb-2">{topic.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed mb-5">{topic.desc}</p>
+                </div>
+                <div className="space-y-2 pt-3 border-t border-gray-100 text-sm font-bold">
+                  <Link to={topic.productLink} className="block text-primary hover:text-primary-dark hover:underline">
+                    → {topic.productLabel}
+                  </Link>
+                  <Link to={topic.guideLink} className="block text-gray-700 hover:text-primary hover:underline">
+                    📖 {topic.guideLabel}
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-8">
+            <Link to="/blog" className="inline-flex items-center gap-2 text-primary font-bold hover:underline text-sm sm:text-base">
+              Browse All Organic Farming &amp; Pest Control Guides →
+            </Link>
           </div>
         </div>
       </section>

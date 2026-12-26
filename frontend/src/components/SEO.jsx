@@ -1,11 +1,11 @@
 import React, { useEffect } from 'react';
 
 const SEO = ({
-  title = 'Agrishield India | Advanced Crop Protection & Organic Farming Products',
-  description = "Shop India's trusted organic crop protection products, wild animal deterrents, solar alarm strobes, and pest control repellents at Agrishield.",
-  keywords = 'Agrishield, crop protection India, wild boar repellent, solar alarm light, organic snake repellent, farm fence, pest control products for agriculture',
+  title = 'Agrishield India | Organic Crop Protection & Wild Animal Repellents',
+  description = "Shop 100% organic crop protection & wildlife repellents in India: wild boar repellent, snake repellent powder, monkey repellent nuts, car rat spray & BONDON-B.",
+  keywords = 'Agrishield, organic crop protection India, wild boar repellent, organic snake repellent powder, monkey repellent for farms, rat repellent spray for cars, snail repellent, lizard repellent spray, BONDON-B animal repellent',
   canonical = 'https://agrishield.in',
-  image = 'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80',
+  image = 'https://agrishield.in/Desktop%20header1.webp',
   type = 'website',
   schema = null,
 }) => {

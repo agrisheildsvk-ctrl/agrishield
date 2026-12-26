@@ -16,7 +16,7 @@ const Footer = () => {
                 className="h-12 sm:h-14 md:h-16 w-auto object-contain bg-white/95 px-3 py-1.5 rounded-xl shadow-md transition-transform duration-300 hover:scale-105"
               />
             </Link>
-            <p className="text-gray-200 text-sm md:text-base leading-relaxed mb-4">Premium agriculture e-commerce platform providing the best seeds, fertilizers, and farm equipment directly to farmers.</p>
+            <p className="text-gray-200 text-sm md:text-base leading-relaxed mb-4">India&apos;s trusted source for 100% organic crop protection, wild animal deterrents, snake repellents, and eco-friendly pest control solutions.</p>
             <div className="text-xs md:text-sm text-gray-200 space-y-1.5 border-t border-green-800 pt-4">
               <p className="font-bold text-white">Srii Veerabhadreshwara Krushi Kendra</p>
               <p className="text-gray-300">Alkola Circle, Sagara Road, Shivamogga-577204</p>
@@ -28,18 +28,20 @@ const Footer = () => {
           <div className="flex flex-col">
             <h2 className="text-lg font-bold mb-4 text-secondary">Quick Links</h2>
             <ul className="space-y-2 text-gray-200 text-sm md:text-base">
-              <li><Link to="/shop" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Shop Products</Link></li>
+              <li><Link to="/shop" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Shop Organic Repellents</Link></li>
+              <li><Link to="/blog" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Farming &amp; Pest Guides</Link></li>
               <li><Link to="/about" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">About Us</Link></li>
-              <li><Link to="/contact" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Contact</Link></li>
+              <li><Link to="/contact" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Contact &amp; Advisory</Link></li>
             </ul>
           </div>
           
           <div className="flex flex-col">
-            <h2 className="text-lg font-bold mb-4 text-secondary">Customer Service</h2>
+            <h2 className="text-lg font-bold mb-4 text-secondary">Top Solutions</h2>
             <ul className="space-y-2 text-gray-200 text-sm md:text-base">
-              <li><Link to="/faq" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">FAQ</Link></li>
-              <li><Link to="/shipping" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Shipping Policy</Link></li>
-              <li><Link to="/returns" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Return Policy</Link></li>
+              <li><Link to="/product/organic-wild-boar-repellent" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Wild Boar Repellent</Link></li>
+              <li><Link to="/product/organic-snake-repellent" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Organic Snake Repellent</Link></li>
+              <li><Link to="/product/organic-animal-and-bird-repellent" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">BONDON-B Animal Repellent</Link></li>
+              <li><Link to="/product/organic-rat-repellent-spray" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Car Rat Repellent Spray</Link></li>
             </ul>
           </div>
           
@@ -67,7 +69,7 @@ const Footer = () => {
           <p>&copy; {new Date().getFullYear()} Agrishield. All rights reserved.</p>
           <div className="flex space-x-6">
             <Link to="/privacy" className="inline-block py-0.5 text-gray-200 hover:text-yellow-400 transition-colors select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Privacy Policy</Link>
-            <Link to="/terms" className="inline-block py-0.5 text-gray-200 hover:text-yellow-400 transition-colors select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Terms of Service</Link>
+            <Link to="/contact" className="inline-block py-0.5 text-gray-200 hover:text-yellow-400 transition-colors select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Support</Link>
           </div>
         </div>
       </div>

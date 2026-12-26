@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useForm } from 'react-hook-form';
 import { FiMapPin, FiPhone, FiMail, FiSend } from 'react-icons/fi';
@@ -70,8 +71,8 @@ const Contact = () => {
             >
               <div>
                 <h2 className="text-3xl font-bold text-gray-800 mb-6">Get In Touch</h2>
-                <p className="text-gray-600 mb-8 leading-relaxed">
-                  Whether you need assistance with an order, want to learn more about our fertilizers, or need expert farming advice, our team is ready to assist you.
+                <p className="text-gray-600 mb-6 leading-relaxed">
+                  Whether you need assistance with an order, bulk farm pricing, or expert advice on <Link to="/shop" className="text-primary font-semibold hover:underline">organic crop protection products</Link>, our team is ready to assist you. You can also explore our <Link to="/blog" className="text-primary font-semibold hover:underline">pest control &amp; farming guides</Link>.
                 </p>
               </div>
 

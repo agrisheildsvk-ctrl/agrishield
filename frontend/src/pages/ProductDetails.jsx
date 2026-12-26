@@ -8,6 +8,7 @@ import { useLanguage } from '../context/LanguageContext';
 import ProductCard from '../components/shop/ProductCard';
 import SEO from '../components/SEO';
 import { products } from '../data/products';
+import { blogsData } from '../data/blogsData';
 import { trackViewContent } from '../utils/analytics';
 
 const ProductDetails = () => {
@@ -22,6 +23,21 @@ const ProductDetails = () => {
     .filter(p => p.id !== product?.id)
     .sort((a, b) => (a.category === product?.category ? -1 : 1))
     .slice(0, 4);
+
+  const productKeywords = `${product?.slug || ''} ${product?.name || ''} ${product?.category || ''}`
+    .toLowerCase()
+    .split(/[^a-z]+/)
+    .filter(w => w.length > 3 && !['organic', 'repellent', 'spray', 'agrishield'].includes(w));
+
+  const relatedGuides = [...blogsData]
+    .sort((a, b) => {
+      const aText = `${a.slug} ${a.title} ${a.category}`.toLowerCase();
+      const bText = `${b.slug} ${b.title} ${b.category}`.toLowerCase();
+      const aScore = productKeywords.reduce((acc, kw) => acc + (aText.includes(kw) ? 1 : 0), 0);
+      const bScore = productKeywords.reduce((acc, kw) => acc + (bText.includes(kw) ? 1 : 0), 0);
+      return bScore - aScore;
+    })
+    .slice(0, 3);
   const defaultVariant = product?.variants?.find(v => v.isDefault) || product?.variants?.[0] || {
     size: product?.packageSize || '1 kg',
     price: product?.price || '₹400',
@@ -601,6 +617,33 @@ const ProductDetails = () => {
                 </>
               )}
             </ul>
+          </div>
+        </div>
+
+        {/* Related Crop Protection Guides (Internal Backlinks) */}
+        <div className="mt-8 bg-white p-8 rounded-3xl shadow-sm border border-gray-100 max-w-4xl mx-auto">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-5 pb-3 border-b border-gray-100">
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900">Related Crop Protection &amp; Application Guides</h2>
+            <Link to="/blog" className="text-sm font-bold text-primary hover:underline">View All Guides →</Link>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {relatedGuides.map((guide) => (
+              <Link
+                key={guide.id}
+                to={`/blog/${guide.slug}`}
+                className="p-4 rounded-2xl bg-gray-50 hover:bg-green-50/70 border border-gray-100 hover:border-green-200 transition-all flex flex-col justify-between"
+              >
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-primary">{guide.category}</span>
+                  <h3 className="font-bold text-gray-900 text-sm mt-1 line-clamp-2">{guide.title}</h3>
+                </div>
+                <span className="text-xs font-bold text-primary mt-3 inline-block">Read Guide →</span>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-5 pt-4 border-t border-gray-100 flex flex-wrap gap-4 text-xs sm:text-sm font-semibold text-gray-600">
+            <Link to="/shop" className="text-primary hover:underline">← Back to All Organic Repellents</Link>
+            <Link to="/contact" className="text-gray-700 hover:text-primary hover:underline">Need Bulk Pricing or Farm Advice? Contact Us</Link>
           </div>
         </div>
       </div>

@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FiCheckCircle, FiShield, FiTrendingUp, FiUsers } from 'react-icons/fi';
 import SEO from '../components/SEO';
@@ -26,7 +27,7 @@ const About = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6"
           >
-            About Agrishield
+            About Agrishield India
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -34,7 +35,7 @@ const About = () => {
             transition={{ delay: 0.2 }}
             className="text-lg md:text-xl lg:text-2xl text-gray-200 max-w-3xl mx-auto"
           >
-            Empowering farmers with premium agricultural solutions, seeds, and advanced machinery for a prosperous harvest.
+            Empowering Indian farmers with 100% organic crop protection, wild animal deterrents, and eco-friendly pest repellents.
           </motion.p>
         </div>
       </section>
@@ -51,11 +52,22 @@ const About = () => {
             >
               <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Our Story</h2>
               <p className="text-gray-600 mb-4 leading-relaxed text-lg">
-                Agrishield started with a simple vision: to bridge the gap between traditional farming and modern agricultural technology. We understand the challenges farmers face every day, from unpredictable weather to pests and soil degradation.
+                Agrishield India (operated by Srii Veerabhadreshwara Krushi Kendra, Shivamogga) started with a simple vision: to bridge traditional farming with safe, bio-organic wildlife and pest protection.
               </p>
-              <p className="text-gray-600 leading-relaxed text-lg">
-                That's why we have curated a selection of the highest-quality seeds, organic fertilizers, reliable repellents, and heavy-duty machinery. We don't just sell products; we provide complete protection and shielding for your crops, ensuring maximum yield and profitability.
+              <p className="text-gray-600 mb-6 leading-relaxed text-lg">
+                From <Link to="/product/organic-wild-boar-repellent" className="text-primary font-semibold hover:underline">organic wild boar repellents</Link> and <Link to="/product/organic-snake-repellent" className="text-primary font-semibold hover:underline">snake repellent powder</Link> to <Link to="/product/organic-animal-and-bird-repellent" className="text-primary font-semibold hover:underline">BONDON-B multi-species defense</Link>, we help farmers protect crops without harming soil health or wildlife.
               </p>
+              <div className="flex flex-wrap gap-3">
+                <Link to="/shop" className="bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-colors text-sm">
+                  Explore Organic Repellents
+                </Link>
+                <Link to="/blog" className="bg-green-50 hover:bg-green-100 text-primary font-bold px-6 py-3 rounded-xl border border-green-200 transition-colors text-sm">
+                  Read Farming Guides
+                </Link>
+                <Link to="/contact" className="bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold px-6 py-3 rounded-xl transition-colors text-sm">
+                  Contact Agronomists
+                </Link>
+              </div>
             </motion.div>
             <motion.div 
               initial={{ opacity: 0, x: 30 }}

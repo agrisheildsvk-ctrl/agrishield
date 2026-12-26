@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FiSearch, FiMic } from 'react-icons/fi';
 import HeroBanner from '../components/shop/HeroBanner';
@@ -73,9 +73,17 @@ const Shop = () => {
       transition={{ duration: 0.5 }}
     >
       <SEO
-        title="Agrishield Shop | Buy Organic Crop Protection & Repellents Online in India"
-        description="Browse and buy certified organic wild boar repellents, snake repellents, solar alarm strobes, and agricultural fencing products at Agrishield India."
-        keywords={['buy agricultural repellents India', 'organic crop protection products online', 'wild boar repellent price', 'snake repellent powder buy', 'Agrishield shop']}
+        title="Agrishield Shop | Buy Organic Crop Protection & Wild Animal Repellents Online"
+        description="Buy certified organic wild boar repellent, snake repellent powder, monkey repellent nuts, car rat repellent spray, snail repellent, and BONDON-B online in India."
+        keywords={[
+          'buy organic crop protection India',
+          'wild boar repellent online',
+          'organic snake repellent powder price',
+          'monkey repellent nuts for farms',
+          'rat repellent spray for cars',
+          'snail repellent for vegetable crops',
+          'Agrishield shop'
+        ]}
         canonical="https://agrishield.in/shop"
       />
       <HeroBanner />
@@ -140,6 +148,40 @@ const Shop = () => {
       </div>
 
       <ShopFeatures />
+
+      {/* SEO Topic & Internal Backlink Directory */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="bg-white rounded-2xl border border-gray-100 p-6 sm:p-8 shadow-sm">
+          <h2 className="text-xl sm:text-2xl font-extrabold text-gray-900 mb-3">
+            Organic Crop Protection &amp; Pest Control Guides
+          </h2>
+          <p className="text-sm text-gray-600 mb-5">
+            Not sure which repellent fits your farm or home? Read our field-tested guides or{' '}
+            <Link to="/contact" className="text-primary font-bold hover:underline">talk to an Agrishield expert</Link>.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm font-semibold">
+            <Link to="/blog/how-to-protect-crops-from-wild-boars" className="text-gray-700 hover:text-primary hover:underline">
+              → How to Protect Crops from Wild Boars
+            </Link>
+            <Link to="/blog/best-snake-repellent-for-farms-in-india" className="text-gray-700 hover:text-primary hover:underline">
+              → Best Organic Snake Repellent for Farms in India
+            </Link>
+            <Link to="/blog/monkey-repellent-for-farms-how-to-protect-crops-without-harming-wildlife" className="text-gray-700 hover:text-primary hover:underline">
+              → Monkey Repellent for Orchards &amp; Plantations
+            </Link>
+            <Link to="/blog/best-rat-repellent-spray-for-cars" className="text-gray-700 hover:text-primary hover:underline">
+              → Best Rat Repellent Spray for Cars &amp; Storage
+            </Link>
+            <Link to="/blog/best-snail-repellent-for-vegetable-crops" className="text-gray-700 hover:text-primary hover:underline">
+              → Best Snail Repellent for Vegetable Crops
+            </Link>
+            <Link to="/blog/best-crop-protection-solutions-for-farmers-during-monsoon-season" className="text-gray-700 hover:text-primary hover:underline">
+              → Monsoon Crop Protection Solutions for Farmers
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <Newsletter />
     </motion.div>
   );
