@@ -58,10 +58,33 @@ app.use(express.static(frontendDist, {
   }
 }));
 
-// For any route not matched by API, serve frontend index.html
+const knownSpaPrefixes = [
+  '/',
+  '/shop',
+  '/about',
+  '/contact',
+  '/blog',
+  '/product',
+  '/cart',
+  '/checkout',
+  '/order-success',
+  '/login',
+  '/register',
+  '/profile',
+  '/privacy',
+  '/admin'
+];
+
+// For any route not matched by API, serve frontend index.html (with 404 status for unknown paths to prevent Soft 404s)
 app.get('*', (req, res, next) => {
   if (req.path.startsWith('/api')) {
     return next();
+  }
+  const isKnownRoute = knownSpaPrefixes.some((prefix) =>
+    prefix === '/' ? req.path === '/' : req.path === prefix || req.path.startsWith(`${prefix}/`)
+  );
+  if (!isKnownRoute) {
+    res.status(404);
   }
   res.sendFile(path.join(frontendDist, 'index.html'), (err) => {
     if (err) {
