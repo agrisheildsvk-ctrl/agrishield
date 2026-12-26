@@ -3,6 +3,7 @@ import { useAuth } from '../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import BoughtProductsList from '../components/BoughtProductsList';
+import SEO from '../components/SEO';
 import { 
   FaUser, 
   FaPhoneAlt, 
@@ -101,6 +102,12 @@ const Profile = () => {
               </div>
 
               <div className="text-center sm:text-left">
+                <SEO
+                  title="Farmer Profile | Agrishield India"
+                  description="Manage your Agrishield farmer profile."
+                  canonical="https://agrisheild.com/profile"
+                  robots="noindex, nofollow"
+                />
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-sm text-xs font-bold uppercase tracking-wider mb-2">
                   <FaSeedling /> Verified Farmer Account
                 </span>

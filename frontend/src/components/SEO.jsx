@@ -1,12 +1,15 @@
 import React, { useEffect } from 'react';
 
+const SITE_URL = 'https://agrisheild.com';
+
 const SEO = ({
   title = 'Agrishield India | Organic Crop Protection & Wild Animal Repellents',
   description = "Shop 100% organic crop protection & wildlife repellents in India: wild boar repellent, snake repellent powder, monkey repellent nuts, car rat spray & BONDON-B.",
   keywords = 'Agrishield, organic crop protection India, wild boar repellent, organic snake repellent powder, monkey repellent for farms, rat repellent spray for cars, snail repellent, lizard repellent spray, BONDON-B animal repellent',
-  canonical = 'https://agrishield.in',
-  image = 'https://agrishield.in/Desktop%20header1.webp',
+  canonical = SITE_URL,
+  image = `${SITE_URL}/Desktop%20header1.webp`,
   type = 'website',
+  robots = 'index, follow',
   schema = null,
 }) => {
   useEffect(() => {
@@ -26,8 +29,9 @@ const SEO = ({
       tag.setAttribute('content', contentValue);
     };
 
-    // 2. Meta Description
+    // 2. Meta Description & Robots
     setMetaTag('meta[name="description"]', 'name', 'description', description);
+    setMetaTag('meta[name="robots"]', 'name', 'robots', robots);
 
     // 3. Meta Keywords
     const keywordsStr = Array.isArray(keywords) ? keywords.join(', ') : keywords;
@@ -46,8 +50,8 @@ const SEO = ({
     const fullImageUrl = image
       ? image.startsWith('http')
         ? image
-        : `https://agrishield.in${encodeURI(image)}`
-      : 'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80';
+        : `${SITE_URL}${encodeURI(image)}`
+      : `${SITE_URL}/Desktop%20header1.webp`;
 
     // 5. Open Graph (og:*) Tags
     setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
@@ -62,18 +66,23 @@ const SEO = ({
     setMetaTag('meta[name="twitter:description"]', 'name', 'twitter:description', description);
     setMetaTag('meta[name="twitter:image"]', 'name', 'twitter:image', fullImageUrl);
 
-    // 7. JSON-LD Schema
+    // 7. JSON-LD Schema (supports single object or array of schemas)
+    const existingScript = document.querySelector('script[id="dynamic-seo-schema"]');
     if (schema) {
-      let scriptTag = document.querySelector('script[id="dynamic-seo-schema"]');
-      if (!scriptTag) {
-        scriptTag = document.createElement('script');
+      const scriptTag = existingScript || document.createElement('script');
+      if (!existingScript) {
         scriptTag.setAttribute('type', 'application/ld+json');
         scriptTag.setAttribute('id', 'dynamic-seo-schema');
         document.head.appendChild(scriptTag);
       }
-      scriptTag.textContent = JSON.stringify(schema);
+      const payload = Array.isArray(schema)
+        ? { "@context": "https://schema.org", "@graph": schema.map(({ "@context": _ctx, ...rest }) => rest) }
+        : schema;
+      scriptTag.textContent = JSON.stringify(payload);
+    } else if (existingScript) {
+      existingScript.remove();
     }
-  }, [title, description, keywords, canonical, image, type, schema]);
+  }, [title, description, keywords, canonical, image, type, robots, schema]);
 
   return null;
 };

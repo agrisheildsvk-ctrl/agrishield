@@ -14,7 +14,8 @@ export const products = [
       '/wild boar repellent method of application eng .jpeg'
     ],
     methodImage: '/wild boar repellent method of application eng .jpeg',
-    seoTitle: 'Agrishield Organic Wild Boar Repellent - 100% Crop Protection Granules',
+    seoTitle: 'Wild Boar Repellent for Farms – Crop Protection from Wild Boars & Pigs | Agrishield',
+    seoKeywords: ['Wild boar repellent for farms', 'crop protection from wild boar', 'Organic wild boar repellent', 'wild pig repellent', 'how to protect crops from wild pig', 'buy organic wild boar repellent online', 'best wild boar repellent for farmland'],
     seoAlt: 'Agrishield Organic Wild Boar Repellent Granules for Indian Farmland Protection',
     packageSize: '3 kg',
     price: '₹1,590',
@@ -45,7 +46,8 @@ export const products = [
       '/Snake repellent method of application eng .jpeg'
     ],
     methodImage: '/Snake repellent method of application eng .jpeg',
-    seoTitle: 'Agrishield Natural Snake Repellent Powder - Farmland & Boundary Protection',
+    seoTitle: 'Snake Repellent for Farms – Natural & Organic Powder | Agrishield',
+    seoKeywords: ['Snake repellent for farms', 'Natural snake repellent', 'organic snake repellent powder', 'snake repellent for farmland', 'snake repellent powder for agriculture'],
     seoAlt: 'Agrishield Organic Snake Repellent Powder for Farm Boundary Line Defense',
     packageSize: '1 kg',
     variants: [
@@ -94,7 +96,8 @@ export const products = [
       '/Rat Repellent method of application eng.jpeg'
     ],
     methodImage: '/Rat Repellent method of application eng.jpeg',
-    seoTitle: 'Agrishield Organic Rat Squirrel & Rabbit Repellent for Farmland',
+    seoTitle: 'Rat, Squirrel & Rabbit Repellent Spray for Agriculture | Agrishield',
+    seoKeywords: ['Rat repellent for agriculture', 'rabbit spray', 'squirrel repellent spray', 'rabbit repellent spray', 'Squirrel repellent for farms', 'rabbit repellent for crops', 'rodent repellent', 'rat repellent for agricultural fields'],
     seoAlt: 'Agrishield Organic Repellent against Rats Squirrels and Rabbits in Agriculture',
     packageSize: '1 kg',
     variants: [
@@ -120,7 +123,8 @@ export const products = [
     images: [
       '/agrishield-organic-snail-repellent.webp'
     ],
-    seoTitle: 'Agrishield Organic Snail Repellent - Garden & Agriculture Crop Protection',
+    seoTitle: 'Organic Snail Repellent & Snail Spray for Agriculture & Gardens | Agrishield',
+    seoKeywords: ['Organic snail repellent', 'snail spray', 'snail repellent spray', 'Snail control for agriculture', 'snail repellent for gardens', 'natural snail repellent for farms'],
     seoAlt: 'Agrishield Organic Snail Repellent Powder for Agricultural Farmland and Gardens',
     description: 'Effective organic repellent protection against Snails and crop pests in agricultural farmland and gardens.',
     packageSize: '1 kg',
@@ -134,7 +138,7 @@ export const products = [
   {
     id: 5,
     slug: 'organic-lizard-repellent',
-    name: 'LIZZARD',
+    name: 'LIZARD REPELLENT',
     category: 'Specialty',
     price: '₹140',
     originalPrice: '₹270',
@@ -148,7 +152,8 @@ export const products = [
       '/Lizaard method of application eng.jpeg'
     ],
     methodImage: '/Lizaard method of application eng.jpeg',
-    seoTitle: 'Agrishield Organic Lizard Repellent Spray & Solution for Home and Farm',
+    seoTitle: 'Lizard Repellent Spray & Powder – Natural Lizard Spray for Home & Farm | Agrishield',
+    seoKeywords: ['Lizard repellent spray', 'lizard repellent', 'lizard repellent powder', 'Lizard spray for home', 'natural lizard repellent', 'organic lizard repellent for warehouses'],
     seoAlt: 'Agrishield Organic Lizard Repellent for Agricultural Warehouses and Farm Buildings',
     packageSize: '100 ml',
     variants: [
@@ -175,7 +180,8 @@ export const products = [
       '/Rat Repellent method of application eng.jpeg'
     ],
     methodImage: '/Rat Repellent method of application eng.jpeg',
-    seoTitle: 'Agrishield Long-Lasting Organic Rat Repellent Spray for Agriculture',
+    seoTitle: 'Rat Repellent Spray for Cars & Agricultural Storage | Agrishield',
+    seoKeywords: ['Rat repellent spray for cars', 'car engine wiring rat protection spray', 'organic rodent spray for tractors', 'mouse repellent for vehicles'],
     seoAlt: 'Agrishield Organic Rat Repellent Spray bottle for agricultural crops and storage',
     packageSize: '200 ml',
     variants: [
@@ -194,7 +200,8 @@ export const products = [
     images: [
       '/agrishield-bondon-b-animal-bird-repellent.webp'
     ],
-    seoTitle: 'BONDON-B All Animals & Birds Repellent Liquid - Agrishield India',
+    seoTitle: 'BONDON-B Multi Animal Repellent for Farms & Birds | Agrishield',
+    seoKeywords: ['Multi animal repellent for farms', 'All animal repellent', 'multi-species crop protection', 'animal repellent for agriculture', 'multi animal repellent for agriculture'],
     seoAlt: 'BONDON-B Comprehensive Organic Animal and Bird Crop Repellent by Agrishield',
     price: '₹530',
     originalPrice: '₹1,050',
@@ -261,7 +268,8 @@ export const products = [
       '/Monkey repelling nuts method of application eng.jpeg'
     ],
     methodImage: '/Monkey repelling nuts method of application eng.jpeg',
-    seoTitle: 'Agrishield Organic Monkey Repellent Nuts - Fruit Orchard & Crop Defense',
+    seoTitle: 'Monkey Repellent for Farms & Fruit Orchards (Organic Nuts) | Agrishield',
+    seoKeywords: ['Monkey repellent for farms', 'organic monkey repellent nuts', 'fruit orchard monkey deterrent', 'humane monkey control for plantations'],
     seoAlt: 'Agrishield Organic Monkey Repellent Nuts for protecting fruit orchards and plantations',
     packageSize: '250 gm',
     variants: [
@@ -287,7 +295,8 @@ export const products = [
       '/agrishield-dr-mullu-crop-defender.webp',
       '/dr-mullu.webp'
     ],
-    seoTitle: 'Agrishield Dr Mullu Specialty Crop Defender & Plant Protector',
+    seoTitle: 'Dr Mullu Crop Defender – Organic Animal Repellent for Farms | Agrishield',
+    seoKeywords: ['Dr Mullu', 'Dr Mullu organic crop defender', 'Organic animal repellent for crops', 'bio-organic agricultural crop protector', 'wildlife deterrent for farmland'],
     seoAlt: 'Agrishield Dr Mullu Crop Protection Specialty Liquid for Agricultural Farms',
     packageSize: '100 ml',
     variants: [
@@ -313,7 +322,8 @@ export const products = [
     images: [
       '/agrishield-organic-insect-repellent.webp'
     ],
-    seoTitle: 'Agrishield Organic Insect & Ant Repellent - 100% Eco-Friendly Pest Control',
+    seoTitle: 'Organic Insect & Ant Repellent – Eco-Friendly Pest Control | Agrishield',
+    seoKeywords: ['Organic insect and ant repellent', 'eco-friendly pest control for vegetable gardens', 'natural ant aphid caterpillar spray', 'organic farm insect deterrent'],
     seoAlt: 'Agrishield Organic Insects and Ant Repellent for Farmland and Organic Farms',
     description: '100% organic and eco-friendly repellent to protect crops from ants, caterpillars, aphids, and harmful farmland insects.',
     packageSize: '1 kg',

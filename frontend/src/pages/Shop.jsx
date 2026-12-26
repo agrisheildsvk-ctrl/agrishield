@@ -73,18 +73,24 @@ const Shop = () => {
       transition={{ duration: 0.5 }}
     >
       <SEO
-        title="Agrishield Shop | Buy Organic Crop Protection & Wild Animal Repellents Online"
-        description="Buy certified organic wild boar repellent, snake repellent powder, monkey repellent nuts, car rat repellent spray, snail repellent, and BONDON-B online in India."
+        title="Agricultural Repellent Products | Buy Crop Protection Products Online – Agrishield"
+        description="Buy agricultural repellent products and crop protection products online in India. Shop organic wild boar, snake, rat, monkey, snail, and lizard repellents."
         keywords={[
-          'buy organic crop protection India',
-          'wild boar repellent online',
-          'organic snake repellent powder price',
-          'monkey repellent nuts for farms',
-          'rat repellent spray for cars',
-          'snail repellent for vegetable crops',
+          'Agricultural repellent products',
+          'Buy crop protection products online',
+          'Crop protection products online India',
+          'Organic animal repellents',
           'Agrishield shop'
         ]}
-        canonical="https://agrishield.in/shop"
+        canonical="https://agrisheild.com/shop"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agrisheild.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Shop", "item": "https://agrisheild.com/shop" }
+          ]
+        }}
       />
       <HeroBanner />
 

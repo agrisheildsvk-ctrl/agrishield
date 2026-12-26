@@ -132,39 +132,79 @@ const ProductDetails = () => {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
     >
-      {product && (
-        <SEO
-          title={`${product.title} (${selectedVariant.size}) | Agrishield Shop`}
-          description={`Buy ${product.title} at ${selectedVariant.price} in India. ${product.shortDescription || product.description}`}
-          keywords={[product.title, product.category, 'Agrishield crop protection', 'buy agriculture product online India']}
-          canonical={`https://agrishield.in/product/${product.slug || product.id}`}
-          image={selectedImage || product.image}
-          type="product"
-          schema={{
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": product.title,
-            "image": selectedImage || product.image,
-            "description": product.shortDescription || product.description,
-            "sku": product.badge || `AGRI-PROD-${product.id}`,
-            "brand": {
-              "@type": "Brand",
-              "name": "Agrishield India"
-            },
-            "offers": {
-              "@type": "Offer",
-              "url": `https://agrishield.in/product/${product.slug || product.id}`,
-              "priceCurrency": "INR",
-              "price": selectedVariant.price ? selectedVariant.price.replace(/[^0-9.]/g, '') : '400',
-              "availability": "https://schema.org/InStock",
-              "seller": {
-                "@type": "Organization",
-                "name": "Agrishield India"
+      {product && (() => {
+        const productName = product.name;
+        const productTitle = product.seoTitle || product.name;
+        const productDesc = product.description || `Buy ${productName} (${selectedVariant.size}) at ${selectedVariant.price} in India from Agrishield.`;
+        const productUrl = `https://agrisheild.com/product/${product.slug || product.id}`;
+        const rawImage = selectedImage || product.image || '/Desktop%20header1.webp';
+        const fullImage = rawImage.startsWith('http') ? rawImage : `https://agrisheild.com${encodeURI(rawImage)}`;
+        const productFaqs = [
+          {
+            q: `What crops and areas is ${productName} suitable for?`,
+            a: `${product.usage?.crops || 'All agricultural crops, orchards, and farm boundaries'}. Target pest/wildlife: ${product.usage?.pest || product.category}.`
+          },
+          {
+            q: `How do I apply ${productName}?`,
+            a: product.usage?.application || 'Follow the method of application instructions provided on the product packaging.'
+          },
+          {
+            q: `Is ${productName} organic and safe to use?`,
+            a: `Classification: ${product.classification || 'Bio/Organic'}. Toxicity level: ${product.toxicity || 'Green (Eco-Friendly)'}.`
+          }
+        ];
+
+        return (
+          <SEO
+            title={`${productTitle} (${selectedVariant.size}) | Agrishield India`}
+            description={`Buy ${productName} (${selectedVariant.size}) at ${selectedVariant.price} in India. ${productDesc}`}
+            keywords={product.seoKeywords || [productName, product.category, 'Agrishield crop protection', 'organic repellent India']}
+            canonical={productUrl}
+            image={fullImage}
+            type="product"
+            schema={[
+              {
+                "@type": "Product",
+                "name": productName,
+                "image": fullImage,
+                "description": productDesc,
+                "sku": `AGRI-PROD-${product.id}`,
+                "brand": {
+                  "@type": "Brand",
+                  "name": "Agrishield India"
+                },
+                "offers": {
+                  "@type": "Offer",
+                  "url": productUrl,
+                  "priceCurrency": "INR",
+                  "price": selectedVariant.price ? selectedVariant.price.replace(/[^0-9.]/g, '') : '400',
+                  "availability": "https://schema.org/InStock",
+                  "seller": {
+                    "@type": "Organization",
+                    "name": "Agrishield India"
+                  }
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agrisheild.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Shop", "item": "https://agrisheild.com/shop" },
+                  { "@type": "ListItem", "position": 3, "name": productName, "item": productUrl }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": productFaqs.map((faq) => ({
+                  "@type": "Question",
+                  "name": faq.q,
+                  "acceptedAnswer": { "@type": "Answer", "text": faq.a }
+                }))
               }
-            }
-          }}
-        />
-      )}
+            ]}
+          />
+        );
+      })()}
       {/* Breadcrumbs */}
       <div className="bg-white border-b border-gray-100 py-3 px-4 sm:px-6 lg:px-8 text-sm font-medium text-gray-500 flex items-center gap-2">
         <Link to="/" className="hover:text-primary">Home</Link> <FiChevronRight className="w-4 h-4" />
@@ -617,6 +657,22 @@ const ProductDetails = () => {
                 </>
               )}
             </ul>
+
+            <h4 className="text-lg font-bold text-gray-900 mb-3 mt-8">Frequently Asked Questions</h4>
+            <div className="space-y-3 text-sm">
+              <div className="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                <p className="font-bold text-gray-900 mb-1">What crops and areas is {product.name} suitable for?</p>
+                <p className="text-gray-600">{product.usage?.crops || 'All agricultural crops, orchards, and farm boundaries'}. Target: {product.usage?.pest || product.category}.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                <p className="font-bold text-gray-900 mb-1">How do I apply {product.name}?</p>
+                <p className="text-gray-600">{product.usage?.application || 'Follow the method of application instructions provided on the product packaging.'}</p>
+              </div>
+              <div className="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                <p className="font-bold text-gray-900 mb-1">Is {product.name} organic and safe to use?</p>
+                <p className="text-gray-600">Classification: {product.classification || 'Bio/Organic'}. Toxicity level: {product.toxicity || 'Green (Eco-Friendly)'}.</p>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -644,6 +700,27 @@ const ProductDetails = () => {
           <div className="mt-5 pt-4 border-t border-gray-100 flex flex-wrap gap-4 text-xs sm:text-sm font-semibold text-gray-600">
             <Link to="/shop" className="text-primary hover:underline">← Back to All Organic Repellents</Link>
             <Link to="/contact" className="text-gray-700 hover:text-primary hover:underline">Need Bulk Pricing or Farm Advice? Contact Us</Link>
+          </div>
+
+          <div className="mt-5 pt-4 border-t border-gray-100">
+            <p className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3">
+              Explore All Agrishield Crop Protection Products
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {products.map((p) => (
+                <Link
+                  key={p.id}
+                  to={`/product/${p.slug}`}
+                  className={`text-xs font-semibold px-3 py-1.5 rounded-full border transition-colors ${
+                    p.id === product.id
+                      ? 'bg-primary text-white border-primary'
+                      : 'bg-gray-50 text-gray-700 border-gray-200 hover:border-primary hover:text-primary'
+                  }`}
+                >
+                  {p.name}
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </div>

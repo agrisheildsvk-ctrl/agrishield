@@ -11,10 +11,18 @@ const About = () => {
   return (
     <div className="flex flex-col min-h-screen w-full bg-gray-50 pb-16 overflow-hidden">
       <SEO
-        title="About Agrishield | Protecting Indian Agriculture & Farmers"
-        description="Learn about Agrishield India's mission to protect agricultural crops and farmers from wild animal attacks, pests, snakes, and crop damage."
-        keywords={['about Agrishield', 'Agrishield India company profile', 'agricultural crop protection brand India', 'farmer protection company']}
-        canonical="https://agrishield.in/about"
+        title="Agrishield Agricultural Solutions | Agricultural Crop Protection Company"
+        description="Learn about Agrishield agricultural solutions (Srii Veerabhadreshwara Krushi Kendra, Shivamogga), an agricultural crop protection company helping Indian farmers."
+        keywords={['Agrishield agricultural solutions', 'Agricultural crop protection company', 'organic crop protection India', 'farmer protection company']}
+        canonical="https://agrisheild.com/about"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agrisheild.com/" },
+            { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://agrisheild.com/about" }
+          ]
+        }}
       />
       {/* Hero Section */}
       <section className="relative w-full bg-primary-dark text-white py-20 md:py-32">

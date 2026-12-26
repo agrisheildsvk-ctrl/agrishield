@@ -27,7 +27,9 @@ const Cart = () => {
         <SEO
           title="Your Shopping Cart | Agrishield Shop"
           description="Review your selected agricultural crop protection products and proceed to secure checkout on Agrishield India."
-          canonical="https://agrishield.in/cart"
+          canonical="https://agrisheild.com/cart"
+        robots="noindex, nofollow"
+          robots="noindex, nofollow"
         />
         <div className="bg-white p-12 rounded-3xl shadow-xl flex flex-col items-center max-w-lg w-full text-center border border-gray-50">
           <div className="w-32 h-32 bg-green-50 rounded-full flex items-center justify-center mb-6">
@@ -52,7 +54,8 @@ const Cart = () => {
       <SEO
         title="Your Shopping Cart | Agrishield Shop"
         description="Review your selected agricultural crop protection products and proceed to secure checkout on Agrishield India."
-        canonical="https://agrishield.in/cart"
+        canonical="https://agrisheild.com/cart"
+        robots="noindex, nofollow"
       />
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-wrap items-center gap-2 sm:gap-4 mb-6 sm:mb-8">

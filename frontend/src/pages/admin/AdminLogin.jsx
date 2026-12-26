@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FiLock, FiUser, FiArrowRight } from 'react-icons/fi';
+import SEO from '../../components/SEO';
 
 const AdminLogin = () => {
   const [username, setUsername] = useState('');
@@ -26,6 +27,12 @@ const AdminLogin = () => {
 
   return (
     <div className="min-h-screen bg-bg-shop flex items-center justify-center p-4">
+      <SEO
+        title="Admin Login | Agrishield India"
+        description="Restricted admin login."
+        canonical="https://agrisheild.com/admin/login"
+        robots="noindex, nofollow"
+      />
       <motion.div 
         className="max-w-md w-full bg-white rounded-3xl shadow-xl p-8 border border-gray-100"
         initial={{ opacity: 0, y: 20 }}

@@ -5,6 +5,7 @@ import { FiCheckCircle, FiDownload, FiArrowRight, FiFileText, FiTruck, FiRefresh
 import axios from 'axios';
 import { trackPurchase } from '../utils/analytics';
 import { generateInvoicePDF } from '../utils/generateInvoicePDF';
+import SEO from '../components/SEO';
 
 const OrderSuccess = () => {
   const location = useLocation();
@@ -208,6 +209,12 @@ const OrderSuccess = () => {
       </AnimatePresence>
 
       <div className="max-w-3xl w-full bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
+        <SEO
+          title="Order Confirmed | Agrishield India"
+          description="Your Agrishield order confirmation."
+          canonical="https://agrisheild.com/order-success"
+          robots="noindex, nofollow"
+        />
         
         {/* Header Section */}
         <div className="bg-primary/5 p-8 sm:p-12 text-center border-b border-gray-100">

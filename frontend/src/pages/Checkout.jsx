@@ -384,7 +384,8 @@ const Checkout = () => {
       <SEO
         title="Secure Checkout | Agrishield Shop"
         description="Complete your order for certified agricultural crop protection products with secure Razorpay and cash-on-delivery options."
-        canonical="https://agrishield.in/checkout"
+        canonical="https://agrisheild.com/checkout"
+        robots="noindex, nofollow"
       />
       <div className="max-w-7xl mx-auto">
         <div className="flex items-center gap-4 mb-8">

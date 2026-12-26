@@ -182,7 +182,9 @@ const Login = () => {
         <SEO
           title={`${farmerName}'s Account & Bought Products | Agrishield`}
           description="View your farmer profile, order history, and re-order previously bought agricultural protection products."
-          canonical="https://agrishield.in/login"
+          canonical="https://agrisheild.com/login"
+        robots="noindex, nofollow"
+          robots="noindex, nofollow"
         />
         <div className="max-w-4xl mx-auto space-y-8">
           {/* Top Banner */}
@@ -234,7 +236,8 @@ const Login = () => {
       <SEO
         title="Farmer Login & Account | Agrishield India"
         description="Log in to your Agrishield farmer account using phone OTP or Google to manage agricultural crop protection orders and advisory."
-        canonical="https://agrishield.in/login"
+        canonical="https://agrisheild.com/login"
+        robots="noindex, nofollow"
       />
       <div className="w-full max-w-md bg-white rounded-3xl shadow-xl border border-emerald-100 overflow-hidden">
         

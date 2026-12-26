@@ -101,37 +101,57 @@ const BlogDetails = () => {
 
   return (
     <article className="bg-gray-50 min-h-screen pb-20">
-      {blog && (
-        <SEO
-          title={blog.metaTitle || `${blog.title} | Agrishield Blog`}
-          description={blog.metaDescription || blog.shortDescription}
-          keywords={blog.metaKeywords || [blog.title, blog.category, 'Agrishield blog', 'farming guide']}
-          canonical={blog.canonicalUrl || `https://agrishield.in/blog/${blog.slug}`}
-          image={blog.image}
-          type="article"
-          schema={{
-            "@context": "https://schema.org",
-            "@type": "Article",
-            "headline": blog.title,
-            "description": blog.metaDescription || blog.shortDescription,
-            "image": blog.image,
-            "author": {
-              "@type": "Person",
-              "name": blog.author,
-              "jobTitle": blog.authorRole
-            },
-            "publisher": {
-              "@type": "Organization",
-              "name": "Agrishield India",
-              "logo": {
-                "@type": "ImageObject",
-                "url": "https://agrishield.in/agri%20logo.webp"
+      {blog && (() => {
+        const blogUrl = blog.canonicalUrl || `https://agrisheild.com/blog/${blog.slug}`;
+        const fullBlogImage = blog.image
+          ? (blog.image.startsWith('http') ? blog.image : `https://agrisheild.com${encodeURI(blog.image)}`)
+          : 'https://agrisheild.com/Desktop%20header1.webp';
+        const parsedDate = Date.parse(blog.date);
+        const isoDate = !Number.isNaN(parsedDate) ? new Date(parsedDate).toISOString().split('T')[0] : '2026-08-28';
+
+        return (
+          <SEO
+            title={blog.metaTitle || `${blog.title} | Agrishield Blog`}
+            description={blog.metaDescription || blog.shortDescription}
+            keywords={blog.metaKeywords || [blog.title, blog.category, 'Agrishield blog', 'farming guide']}
+            canonical={blogUrl}
+            image={fullBlogImage}
+            type="article"
+            schema={[
+              {
+                "@type": "Article",
+                "headline": blog.title,
+                "description": blog.metaDescription || blog.shortDescription,
+                "image": fullBlogImage,
+                "mainEntityOfPage": { "@type": "WebPage", "@id": blogUrl },
+                "author": {
+                  "@type": "Person",
+                  "name": blog.author,
+                  "jobTitle": blog.authorRole
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Agrishield India",
+                  "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://agrisheild.com/agri%20logo.webp"
+                  }
+                },
+                "datePublished": isoDate,
+                "dateModified": isoDate
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agrisheild.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://agrisheild.com/blog" },
+                  { "@type": "ListItem", "position": 3, "name": blog.title, "item": blogUrl }
+                ]
               }
-            },
-            "datePublished": blog.date
-          }}
-        />
-      )}
+            ]}
+          />
+        );
+      })()}
       {/* Top Bar Navigation */}
       <div className="bg-white border-b border-gray-200 sticky top-16 z-30 shadow-xs">
         <div className="max-w-4xl mx-auto px-4 py-3.5 flex items-center justify-between">

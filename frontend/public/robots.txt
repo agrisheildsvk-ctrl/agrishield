@@ -41,4 +41,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://agrishield.in/sitemap.xml
+Sitemap: https://agrisheild.com/sitemap.xml

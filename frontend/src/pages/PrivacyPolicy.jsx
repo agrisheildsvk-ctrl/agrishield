@@ -122,7 +122,7 @@ const PrivacyPolicy = () => {
       <SEO
         title="Privacy Policy & Terms | Agrishield India"
         description="Read Agrishield India's privacy policy, data collection terms, and customer security guidelines for agricultural crop protection purchases."
-        canonical="https://agrishield.in/privacy"
+        canonical="https://agrisheild.com/privacy"
       />
       <div className="max-w-4xl mx-auto">
         

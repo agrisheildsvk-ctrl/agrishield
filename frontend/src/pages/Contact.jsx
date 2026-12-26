@@ -28,10 +28,18 @@ const Contact = () => {
   return (
     <div className="flex flex-col min-h-screen w-full bg-gray-50 pb-16 overflow-hidden">
       <SEO
-        title="Contact Agrishield India | Customer Support & Agricultural Advisory"
-        description="Get in touch with Agrishield customer service, agricultural expert support, and bulk order advisory for crop protection products."
-        keywords={['contact Agrishield', 'Agrishield customer care number', 'agricultural advisory support India', 'crop protection help']}
-        canonical="https://agrishield.in/contact"
+        title="Agrishield Contact | Agricultural Product Supplier India"
+        description="Agrishield contact details for agricultural product supplier India: WhatsApp advisory, bulk farm orders, and support from Shivamogga Krushi Kendra."
+        keywords={['Agrishield contact', 'Agricultural product supplier India', 'Agrishield customer care number', 'agricultural advisory support India']}
+        canonical="https://agrisheild.com/contact"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agrisheild.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://agrisheild.com/contact" }
+          ]
+        }}
       />
       {/* Hero Section */}
       <section className="relative w-full bg-primary-dark text-white py-16 md:py-24">

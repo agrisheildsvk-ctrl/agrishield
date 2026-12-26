@@ -12,6 +12,7 @@ import AdminUsers from './AdminUsers';
 import AdminSettings from '../../components/admin/AdminSettings';
 import { exportOrdersToExcel } from '../../utils/excelExport';
 import ExcelDataViewerModal from '../../components/admin/ExcelDataViewerModal';
+import SEO from '../../components/SEO';
 
 const AdminDashboard = () => {
   const navigate = useNavigate();
@@ -279,6 +280,12 @@ const AdminDashboard = () => {
 
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col md:flex-row font-sans">
+      <SEO
+        title="Admin Dashboard | Agrishield India"
+        description="Restricted admin dashboard."
+        canonical="https://agrisheild.com/admin"
+        robots="noindex, nofollow"
+      />
       
       {/* Sidebar */}
       <div className="w-full md:w-64 bg-gray-900 text-white flex flex-col shadow-2xl">

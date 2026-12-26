@@ -32,7 +32,7 @@ export const blogsData = [
       'Farm Protection Products',
       'Crop Safety Solutions'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/wild-boar-repellent-solutions-protect-your-farm-from-heavy-crop-damage',
+    canonicalUrl: 'https://agrisheild.com/blog/wild-boar-repellent-solutions-protect-your-farm-from-heavy-crop-damage',
     shortDescription: 'Explore practical wild boar repellent solutions, how non-lethal deterrents work, and how farmers can combine boundaries, sanitation, and repellents for effective crop protection.',
     isFeatured: false,
     content: {
@@ -343,7 +343,7 @@ export const blogsData = [
       'Crop Protection Products',
       'Natural Crop Protection'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/rat-squirrel-rabbit-repellent-complete-guide-to-protecting-crops-naturally',
+    canonicalUrl: 'https://agrisheild.com/blog/rat-squirrel-rabbit-repellent-complete-guide-to-protecting-crops-naturally',
     shortDescription: 'Learn practical and natural ways to protect crops from rats, squirrels, and rabbits, how different deterrent methods work, and what to consider when choosing crop protection products.',
     isFeatured: false,
     content: {
@@ -595,7 +595,7 @@ export const blogsData = [
       'Wildlife Safe Crop Protection',
       'how to protect crops from monkeys'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/monkey-repellent-for-farms-how-to-protect-crops-without-harming-wildlife',
+    canonicalUrl: 'https://agrisheild.com/blog/monkey-repellent-for-farms-how-to-protect-crops-without-harming-wildlife',
     shortDescription: 'Discover how farmers can protect crops from monkeys naturally using wildlife-safe repellents, physical barriers, and smart farm management practices without harming wildlife.',
     isFeatured: false,
     content: {
@@ -781,7 +781,7 @@ export const blogsData = [
       'how to keep snakes away from agricultural land',
       'snake repellent for agriculture in India'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/best-snake-repellent-for-farms-in-india',
+    canonicalUrl: 'https://agrisheild.com/blog/best-snake-repellent-for-farms-in-india',
     shortDescription: 'Discover why snakes enter agricultural fields, how natural botanical deterrents work, and the best practices for effective, eco-friendly Farm Snake Protection in India.',
     isFeatured: true,
     content: {
@@ -1024,7 +1024,7 @@ export const blogsData = [
       'protect car wiring from rats',
       'car rat repellent India'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/best-rat-repellent-spray-for-cars',
+    canonicalUrl: 'https://agrisheild.com/blog/best-rat-repellent-spray-for-cars',
     shortDescription: 'Learn why rodents chew car wiring and how using an organic Rat Repellent Spray for Cars provides safe, long-lasting Car Rat Protection without harsh chemicals.',
     isFeatured: false,
     content: {
@@ -1279,7 +1279,7 @@ export const blogsData = [
       'keep snakes away from home India',
       'AgriShield snake repellent'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/best-snake-repellent-for-farms-and-homes',
+    canonicalUrl: 'https://agrisheild.com/blog/best-snake-repellent-for-farms-and-homes',
     shortDescription: 'Learn why snakes enter farms and residential properties, how natural botanical repellents work, and best practices to keep families, livestock, and crops safe.',
     isFeatured: false,
     content: {
@@ -1532,7 +1532,7 @@ export const blogsData = [
       'Wild Boar Control India',
       'wild boar crop protection'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/how-to-protect-crops-from-wild-boars',
+    canonicalUrl: 'https://agrisheild.com/blog/how-to-protect-crops-from-wild-boars',
     shortDescription: 'Learn why wild boar attacks are increasing across Indian farms, which crops are most vulnerable, and proven methods to protect fields without harming wildlife.',
     isFeatured: false,
     content: {
@@ -1767,7 +1767,7 @@ export const blogsData = [
       'protect vegetables from snails',
       'organic snail repellent India'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/best-snail-repellent-for-vegetable-crops',
+    canonicalUrl: 'https://agrisheild.com/blog/best-snail-repellent-for-vegetable-crops',
     shortDescription: 'Discover why snails thrive in vegetable beds during wet weather, early signs of damage on tender leaves, and best practices for eco-friendly Snail Control.',
     isFeatured: false,
     content: {
@@ -2013,7 +2013,7 @@ export const blogsData = [
       'Safe Pest Control',
       'how to keep lizards away from home and office'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/best-lizard-repellent-spray-for-homes-warehouses-and-commercial-spaces',
+    canonicalUrl: 'https://agrisheild.com/blog/best-lizard-repellent-spray-for-homes-warehouses-and-commercial-spaces',
     shortDescription: 'Learn why lizards enter indoor spaces, how natural botanical repellent sprays work, and best practices for safe, chemical-free Natural Lizard Control.',
     isFeatured: false,
     content: {
@@ -2259,7 +2259,7 @@ export const blogsData = [
       'Farm Safety Tips',
       'Wildlife Damage Prevention'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/best-crop-protection-solutions-for-farmers-during-monsoon-season',
+    canonicalUrl: 'https://agrisheild.com/blog/best-crop-protection-solutions-for-farmers-during-monsoon-season',
     shortDescription: 'Discover practical strategies that every farmer can implement during the rainy season for effective monsoon crop protection, including pest management, improving drainage, and wildlife damage prevention.',
     isFeatured: false,
     content: {
@@ -2488,7 +2488,7 @@ export const blogsData = [
       'Sustainable Agriculture',
       'Wildlife Damage Control'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/organic-wildlife-repellents-future-modern-indian-farming',
+    canonicalUrl: 'https://agrisheild.com/blog/organic-wildlife-repellents-future-modern-indian-farming',
     shortDescription: 'As Indian agriculture evolves, organic wildlife repellents offer a safer, sustainable, and cost-effective way to protect fields from wild animals.',
     isFeatured: false,
     content: {
@@ -2665,7 +2665,7 @@ export const blogsData = [
       'Eco-Friendly Snake Control',
       'Organic Farm Protection'
     ],
-    canonicalUrl: 'https://agrishield.in/blog/best-organic-snake-repellent-for-farms-safe-effective-crop-protection-guide',
+    canonicalUrl: 'https://agrisheild.com/blog/best-organic-snake-repellent-for-farms-safe-effective-crop-protection-guide',
     shortDescription: 'Discover why choosing the best organic snake repellent for farms is essential for safe, eco-friendly crop protection and farm safety without harming wildlife.',
     isFeatured: false,
     content: {

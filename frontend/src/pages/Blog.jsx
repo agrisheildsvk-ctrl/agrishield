@@ -42,10 +42,25 @@ const Blog = () => {
   return (
     <div className="bg-gray-50 min-h-screen text-gray-800 pb-12">
       <SEO
-        title="Agrishield Blog | Latest Farming Tips & Pest Control Guides"
-        description="Read expert agricultural guides on organic pest control, wild animal deterrence, and farming tips from Agrishield agricultural scientists."
-        keywords={['Agrishield blog', 'farming tips India', 'wild boar repellent guide', 'snake control agriculture', 'crop protection methods']}
-        canonical="https://agrishield.in/blog"
+        title="Agricultural Crop Protection Guides | Farming & Pest Management Tips – Agrishield"
+        description="Read agricultural crop protection guides and farming and pest management tips: wild boar control, snake prevention, monkey deterrence, and organic pest management."
+        keywords={[
+          'Agricultural crop protection guides',
+          'Farming and pest management tips',
+          'How to protect crops from wild boars',
+          'Best snake repellent for farms',
+          'Natural crop protection methods',
+          'Organic pest management'
+        ]}
+        canonical="https://agrisheild.com/blog"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agrisheild.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://agrisheild.com/blog" }
+          ]
+        }}
       />
       {/* 1. Hero Banner */}
       <section className="relative overflow-hidden bg-gradient-to-r from-primary-dark via-primary to-green-800 text-white py-10 sm:py-14 flex items-center justify-center">

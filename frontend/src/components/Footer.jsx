@@ -37,11 +37,17 @@ const Footer = () => {
           
           <div className="flex flex-col">
             <h2 className="text-lg font-bold mb-4 text-secondary">Top Solutions</h2>
-            <ul className="space-y-2 text-gray-200 text-sm md:text-base">
-              <li><Link to="/product/organic-wild-boar-repellent" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Wild Boar Repellent</Link></li>
-              <li><Link to="/product/organic-snake-repellent" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Organic Snake Repellent</Link></li>
-              <li><Link to="/product/organic-animal-and-bird-repellent" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">BONDON-B Animal Repellent</Link></li>
-              <li><Link to="/product/organic-rat-repellent-spray" className="inline-flex items-center py-1.5 min-h-[44px] text-gray-200 hover:text-yellow-400 hover:translate-x-1.5 transition-all duration-200 select-none outline-none focus:outline-none bg-transparent hover:bg-transparent">Car Rat Repellent Spray</Link></li>
+            <ul className="space-y-1 text-gray-200 text-sm">
+              <li><Link to="/product/organic-wild-boar-repellent" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Wild Boar Repellent</Link></li>
+              <li><Link to="/product/organic-snake-repellent" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Organic Snake Repellent</Link></li>
+              <li><Link to="/product/organic-animal-and-bird-repellent" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">BONDON-B Animal Repellent</Link></li>
+              <li><Link to="/product/organic-monkey-repellent-nuts" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Monkey Repellent Nuts</Link></li>
+              <li><Link to="/product/organic-rat-repellent-spray" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Car Rat Repellent Spray</Link></li>
+              <li><Link to="/product/organic-rat-squirrel-rabbit-repellent" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Rat, Squirrel &amp; Rabbit Repellent</Link></li>
+              <li><Link to="/product/organic-snail-repellent" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Organic Snail Repellent</Link></li>
+              <li><Link to="/product/organic-lizard-repellent" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Lizard Repellent Spray</Link></li>
+              <li><Link to="/product/dr-mullu-organic-animal-repellent" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Dr Mullu Crop Defender</Link></li>
+              <li><Link to="/product/organic-ant-and-insect-repellent" className="inline-flex items-center py-1 text-gray-200 hover:text-yellow-400 hover:translate-x-1 transition-all duration-200">Insect &amp; Ant Repellent</Link></li>
             </ul>
           </div>
           

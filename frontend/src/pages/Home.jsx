@@ -78,19 +78,21 @@ const Home = () => {
   return (
     <div className="flex flex-col min-h-screen w-full overflow-x-hidden">
       <SEO
-        title="Agrishield India | Organic Crop Protection & Wild Animal Repellents"
-        description="Shop 100% organic crop protection & wild animal repellents in India: wild boar repellent, snake repellent powder, monkey repellent nuts, car rat spray & BONDON-B."
+        title="Agrishield India – Organic Crop Protection & Animal Repellents"
+        description="Shop organic crop protection products and animal repellents for agriculture in India. Natural farm pest control solutions against wild boars, snakes, rats, monkeys, and snails."
         keywords={[
-          'Agrishield India',
-          'organic crop protection India',
-          'wild boar repellent granules',
-          'organic snake repellent powder',
-          'monkey repellent for farms',
-          'rat repellent spray for cars',
-          'BONDON-B animal and bird repellent',
-          'eco-friendly pest control for agriculture'
+          'Organic crop protection products',
+          'Organic crop protection solutions',
+          'Animal repellent for agriculture',
+          'Animal repellent for farms',
+          'Agricultural pest control products',
+          'Farm pest control solutions',
+          'Crop protection products in India',
+          'Farm protection products',
+          'Organic animal repellents',
+          'Natural animal repellents'
         ]}
-        canonical="https://agrishield.in"
+        canonical="https://agrisheild.com"
         schema={homeSchema}
       />
       {/* Responsive Hero Banner Section (Single Swiper with <picture> element for 0 wasted bytes & perfect AI accessibility tree) */}
@@ -185,8 +187,8 @@ const Home = () => {
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4 md:mb-6 leading-tight">
-                Organic Crop Protection. <br />
-                <span className="text-primary">Empowering Indian Farmers.</span>
+                Organic Crop Protection Solutions <br />
+                <span className="text-primary">for Indian Farmers.</span>
               </h1>
 
               <p className="text-gray-600 text-base sm:text-lg mb-6 md:mb-8 leading-relaxed">

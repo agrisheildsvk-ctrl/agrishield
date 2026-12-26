@@ -21,6 +21,7 @@ const Login = lazy(() => import('./pages/Login'));
 const Register = lazy(() => import('./pages/Register'));
 const Profile = lazy(() => import('./pages/Profile'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 const AdminLogin = lazy(() => import('./pages/admin/AdminLogin'));
 const AdminDashboard = lazy(() => import('./pages/admin/AdminDashboard'));
 
@@ -54,6 +55,7 @@ function App() {
                   <Route path="register" element={<Register />} />
                   <Route path="profile" element={<Profile />} />
                   <Route path="privacy" element={<PrivacyPolicy />} />
+                  <Route path="*" element={<NotFound />} />
                 </Route>
                 
                 {/* Admin Routes (Without MainLayout wrapper) */}
